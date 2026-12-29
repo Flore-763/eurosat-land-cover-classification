@@ -29,11 +29,25 @@ RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import importlib.metadata as metadata
+import sys
+
+print("=== ENVIRONNEMENT STREAMLIT ===")
+print("Python :", sys.version)
+
+for package in ["tensorflow", "keras", "numpy", "scikit-learn"]:
+    try:
+        print(package, ":", metadata.version(package))
+    except metadata.PackageNotFoundError:
+        print(package, ": NON INSTALLÉ")
+
 import ui                                                          # noqa: E402
 from src import config                                             # noqa: E402
 from src.data import redimensionner                                # noqa: E402
 from src.evaluation import charger_resultats, charger_predictions  # noqa: E402
 from src.predicteur import charger_predicteur, modeles_disponibles  # noqa: E402
+
+
 
 st.set_page_config(page_title="Scènes satellites · EuroSAT", page_icon="🛰️", layout="wide")
 st.markdown(ui.css(), unsafe_allow_html=True)
