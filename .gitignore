@@ -1,0 +1,31 @@
+
+# Environnements Python
+.venv/
+venv/
+env/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Configuration locale
+.env
+.env.*
+!.env.example
+
+# Dataset EuroSAT et caches
+data/
+EuroSAT_RGB/
+*.zip
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log

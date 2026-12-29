@@ -1,0 +1,53 @@
+{
+  "nom": "svm_pixels",
+  "famille": "ML",
+  "accuracy": 0.6644444444444444,
+  "precision_macro": 0.6602104695900042,
+  "rappel_macro": 0.6616888888888889,
+  "f1_macro": 0.6571756430452507,
+  "f1_par_classe": {
+    "AnnualCrop": 0.6089965397923875,
+    "Forest": 0.8568486096807415,
+    "HerbaceousVegetation": 0.5899441340782123,
+    "Highway": 0.3681159420289855,
+    "Industrial": 0.8529801324503311,
+    "Pasture": 0.7384615384615385,
+    "PermanentCrop": 0.5219941348973607,
+    "Residential": 0.638623326959847,
+    "River": 0.5794655414908579,
+    "SeaLake": 0.8163265306122449
+  },
+  "rappel_par_classe": {
+    "AnnualCrop": 0.5866666666666667,
+    "Forest": 0.9244444444444444,
+    "HerbaceousVegetation": 0.5866666666666667,
+    "Highway": 0.33866666666666667,
+    "Industrial": 0.8586666666666667,
+    "Pasture": 0.8,
+    "PermanentCrop": 0.4746666666666667,
+    "Residential": 0.7422222222222222,
+    "River": 0.5493333333333333,
+    "SeaLake": 0.7555555555555555
+  },
+  "precision_par_classe": {
+    "AnnualCrop": 0.6330935251798561,
+    "Forest": 0.7984644913627639,
+    "HerbaceousVegetation": 0.5932584269662922,
+    "Highway": 0.4031746031746032,
+    "Industrial": 0.8473684210526315,
+    "Pasture": 0.6857142857142857,
+    "PermanentCrop": 0.5798045602605864,
+    "Residential": 0.5604026845637584,
+    "River": 0.6130952380952381,
+    "SeaLake": 0.8877284595300261
+  },
+  "temps_entrainement_s": 38.57438015937805,
+  "temps_inference_ms_par_image": 2.4050471061728325,
+  "taille_modele_mo": null,
+  "n_parametres": null,
+  "chemin_modele": null,
+  "infos": {
+    "description": "Pixels bruts + StandardScaler + PCA(100) + SVC",
+    "caracteristiques": "pixels bruts (ACP 100)"
+  }
+}

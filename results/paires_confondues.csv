@@ -1,0 +1,36 @@
+Classe réelle,Prédite comme,Nombre d'images,% de la classe réelle
+Cultures annuelles,Cultures permanentes,9,2.0
+Rivière,Autoroute / route,9,2.4
+Autoroute / route,Rivière,9,2.4
+Cultures permanentes,Cultures annuelles,8,2.13
+Cultures permanentes,Végétation herbacée,8,2.13
+Végétation herbacée,Forêt,6,1.33
+Pâturage,Végétation herbacée,5,1.67
+Pâturage,Cultures annuelles,4,1.33
+Cultures annuelles,Pâturage,4,0.89
+Végétation herbacée,Pâturage,4,0.89
+Zone résidentielle,Zone industrielle,3,0.67
+Autoroute / route,Cultures annuelles,3,0.8
+Zone industrielle,Zone résidentielle,3,0.8
+Rivière,Cultures annuelles,3,0.8
+Cultures annuelles,Mer / lac,2,0.44
+Autoroute / route,Cultures permanentes,2,0.53
+Autoroute / route,Végétation herbacée,2,0.53
+Végétation herbacée,Cultures permanentes,2,0.44
+Forêt,Végétation herbacée,2,0.44
+Mer / lac,Rivière,2,0.44
+Rivière,Forêt,2,0.53
+Cultures permanentes,Autoroute / route,2,0.53
+Mer / lac,Pâturage,2,0.44
+Végétation herbacée,Autoroute / route,1,0.22
+Autoroute / route,Zone résidentielle,1,0.27
+Autoroute / route,Pâturage,1,0.27
+Autoroute / route,Zone industrielle,1,0.27
+Zone industrielle,Autoroute / route,1,0.27
+Cultures permanentes,Zone résidentielle,1,0.27
+Cultures permanentes,Zone industrielle,1,0.27
+Cultures permanentes,Forêt,1,0.27
+Pâturage,Rivière,1,0.33
+Cultures permanentes,Pâturage,1,0.27
+Zone résidentielle,Cultures permanentes,1,0.22
+Zone résidentielle,Végétation herbacée,1,0.22

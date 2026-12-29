@@ -1,0 +1,58 @@
+{
+  "nom": "cart",
+  "famille": "ML",
+  "accuracy": 0.8014814814814815,
+  "precision_macro": 0.794310531553007,
+  "rappel_macro": 0.7932,
+  "f1_macro": 0.793475823668339,
+  "f1_par_classe": {
+    "AnnualCrop": 0.81199538638985,
+    "Forest": 0.958659217877095,
+    "HerbaceousVegetation": 0.7561761546723953,
+    "Highway": 0.5493333333333333,
+    "Industrial": 0.8706199460916442,
+    "Pasture": 0.7553366174055829,
+    "PermanentCrop": 0.7107001321003963,
+    "Residential": 0.9088913282107574,
+    "River": 0.648074369189907,
+    "SeaLake": 0.9649717514124294
+  },
+  "rappel_par_classe": {
+    "AnnualCrop": 0.7822222222222223,
+    "Forest": 0.9533333333333334,
+    "HerbaceousVegetation": 0.7822222222222223,
+    "Highway": 0.5493333333333333,
+    "Industrial": 0.8613333333333333,
+    "Pasture": 0.7666666666666667,
+    "PermanentCrop": 0.7173333333333334,
+    "Residential": 0.92,
+    "River": 0.6506666666666666,
+    "SeaLake": 0.9488888888888889
+  },
+  "precision_par_classe": {
+    "AnnualCrop": 0.8441247002398081,
+    "Forest": 0.9640449438202248,
+    "HerbaceousVegetation": 0.7318087318087318,
+    "Highway": 0.5493333333333333,
+    "Industrial": 0.8801089918256131,
+    "Pasture": 0.7443365695792881,
+    "PermanentCrop": 0.7041884816753927,
+    "Residential": 0.8980477223427332,
+    "River": 0.6455026455026455,
+    "SeaLake": 0.9816091954022989
+  },
+  "temps_entrainement_s": 22.383085250854492,
+  "temps_inference_ms_par_image": 7.976663495999674,
+  "taille_modele_mo": 0.205939,
+  "n_parametres": null,
+  "chemin_modele": "models/ml/cart.joblib",
+  "infos": {
+    "hyperparametres": {
+      "max_depth": 16,
+      "min_samples_leaf": 5,
+      "criterion": "gini"
+    },
+    "caracteristiques": "couleur + texture + HOG (458)",
+    "description": "Caractéristiques manuelles + StandardScaler + DecisionTreeClassifier"
+  }
+}

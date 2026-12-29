@@ -1,0 +1,53 @@
+{
+  "nom": "resnet50",
+  "famille": "DL",
+  "accuracy": 0.9733333333333334,
+  "precision_macro": 0.9726853365293744,
+  "rappel_macro": 0.9722666666666667,
+  "f1_macro": 0.9724463983115126,
+  "f1_par_classe": {
+    "AnnualCrop": 0.9634551495016611,
+    "Forest": 0.9878721058434399,
+    "HerbaceousVegetation": 0.9657458563535911,
+    "Highway": 0.956989247311828,
+    "Industrial": 0.9880159786950732,
+    "Pasture": 0.9634551495016611,
+    "PermanentCrop": 0.9514824797843666,
+    "Residential": 0.9888888888888889,
+    "River": 0.9652406417112299,
+    "SeaLake": 0.9933184855233853
+  },
+  "rappel_par_classe": {
+    "AnnualCrop": 0.9666666666666667,
+    "Forest": 0.9955555555555555,
+    "HerbaceousVegetation": 0.9711111111111111,
+    "Highway": 0.9493333333333334,
+    "Industrial": 0.9893333333333333,
+    "Pasture": 0.9666666666666667,
+    "PermanentCrop": 0.9413333333333334,
+    "Residential": 0.9888888888888889,
+    "River": 0.9626666666666667,
+    "SeaLake": 0.9911111111111112
+  },
+  "precision_par_classe": {
+    "AnnualCrop": 0.9602649006622517,
+    "Forest": 0.9803063457330415,
+    "HerbaceousVegetation": 0.9604395604395605,
+    "Highway": 0.964769647696477,
+    "Industrial": 0.9867021276595744,
+    "Pasture": 0.9602649006622517,
+    "PermanentCrop": 0.9618528610354223,
+    "Residential": 0.9888888888888889,
+    "River": 0.967828418230563,
+    "SeaLake": 0.9955357142857143
+  },
+  "temps_entrainement_s": 1032.1065587997437,
+  "temps_inference_ms_par_image": 2.5751980392592317,
+  "taille_modele_mo": 216.878505,
+  "n_parametres": 24123018,
+  "chemin_modele": "models/dl/resnet50.keras",
+  "infos": {
+    "description": "ResNet50 ImageNet, tête dense, fine-tuning 30 couches",
+    "epoques": 27
+  }
+}
