@@ -69,6 +69,7 @@ Une application Streamlit propose :
 eurosat-land-cover-classification/
 ├── app/
 ├── src/
+|__ docs/
 ├── notebooks/
 ├── results/
 ├── models/
@@ -94,6 +95,11 @@ pip install -r requirements.txt
 ```bash
 streamlit run app/app.py
 ```
+## lien  de l'application déployée sur streamlit
+https://eurosat-satellite-image-classification.streamlit.app/
+
+Le rapport et le ppt de présentation du projet dans le dossier docs.
+
 
 ## Technologies
 
